@@ -1,0 +1,6 @@
+order_id,customer_id,customer_name,product,category,quantity,amount,status,city,order_date
+F001,11,Alice Cooper,Yoga Mat,Sports,2,49.99,completed,Toronto,2026-05-01
+F002,12,Bob Martin,Running Shoes,Sports,1,89.99,completed,Vancouver,2026-05-02
+F003,13,Carol White,Water Bottle,Accessories,3,19.99,completed,Montreal,2026-05-03
+F004,14,Dan Brown,Resistance Bands,Sports,2,29.99,completed,Calgary,2026-05-04
+F005,15,Eve Wilson,Jump Rope,Sports,1,14.99,completed,Ottawa,2026-05-05
